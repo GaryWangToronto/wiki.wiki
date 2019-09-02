@@ -71,3 +71,6 @@ document.write(''
 <body>
 </body>
 </html> 
+
+===============
+4.https://jasonwatmore.com/post/2018/11/16/angular-7-jwt-authentication-example-tutorial --- JWT for Angular
