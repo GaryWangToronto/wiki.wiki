@@ -74,3 +74,5 @@ document.write(''
 
 ===============
 4.https://jasonwatmore.com/post/2018/11/16/angular-7-jwt-authentication-example-tutorial --- JWT for Angular
+
+5. A Angular play ground :  https://stackblitz.com/edit/angular-playground
