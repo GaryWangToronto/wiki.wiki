@@ -11,3 +11,5 @@
 6. https://javascript.info/promise-basics --- a good promise explanation and resolve introduction.
 
 7. https://github.com/sudheerj/angular-interview-questions/blob/master/README.md#what-is-angular-framework -- Angular interview questions
+
+8. https://github.com/learn-angular-series ---- Learn Angular "da mo qian qiu"
